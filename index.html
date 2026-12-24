@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#102d25" />
+    <title>Christmas Together 🎄</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="snow" aria-hidden="true">❄　 ·　 ❅　 ·　 ❄　 ·　 ❅　 ·　 ❄</div>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="#"
+          ><span class="brand-icon">🎄</span
+          ><span>Christmas <b>Together</b></span></a
+        >
+        <div class="top-actions">
+          <span id="user-label" class="user-label"></span
+          ><button
+            id="logout-btn"
+            class="button button-ghost hidden"
+            type="button"
+          >
+            Log out
+          </button>
+        </div>
+      </header>
+
+      <section id="auth-view" class="auth-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">A little place for your people</p>
+          <h1>Make this Christmas<br /><em>feel a little closer.</em></h1>
+          <p class="hero-description">
+            Send a secret note, leave a kind wish, and share a little festive
+            magic with your friends.
+          </p>
+          <div class="hero-tags">
+            <span>✦ Secret surprises</span><span>✦ Friends-only space</span>
+          </div>
+        </div>
+        <div class="auth-card">
+          <div class="auth-heading">
+            <span class="mini-tree">✳</span>
+            <h2 id="auth-title">Welcome back</h2>
+            <p id="auth-subtitle">Sign in to visit your Christmas corner.</p>
+          </div>
+          <form id="auth-form">
+            <label id="name-label" class="hidden" for="display-name"
+              >Your name</label
+            >
+            <input
+              id="display-name"
+              class="hidden"
+              type="text"
+              maxlength="32"
+              placeholder="e.g. Alex"
+              autocomplete="name"
+            />
+            <label for="email">Email address</label>
+            <input
+              id="email"
+              type="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            />
+            <label for="password">Password</label>
+            <input
+              id="password"
+              type="password"
+              placeholder="At least 6 characters"
+              minlength="6"
+              autocomplete="current-password"
+              required
+            />
+            <button
+              id="auth-submit"
+              class="button button-primary full"
+              type="submit"
+            >
+              Sign in
+            </button>
+          </form>
+          <p class="switch-auth">
+            <span id="switch-copy">New here?</span>
+            <button id="switch-auth" class="text-button" type="button">
+              Create an account
+            </button>
+          </p>
+          <p id="auth-error" class="message error" role="alert"></p>
+        </div>
+      </section>
+
+      <section id="app-view" class="hidden">
+        <div class="welcome-panel">
+          <div>
+            <p class="eyebrow">Your private Christmas corner</p>
+            <h1>
+              Welcome, <span id="welcome-name">friend</span> <span>✨</span>
+            </h1>
+            <p>There’s a little magic waiting for you.</p>
+          </div>
+          <div class="countdown">
+            <span>🎁</span>
+            <div>
+              <small>Christmas is</small
+              ><strong id="countdown-text">Loading…</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <section class="panel compose-panel">
+            <div class="panel-title">
+              <div>
+                <p class="eyebrow">Send a little magic</p>
+                <h2>Secret surprise</h2>
+              </div>
+              <span class="panel-emoji">💌</span>
+            </div>
+            <form id="secret-form">
+              <label for="recipient">Choose a friend</label>
+              <select id="recipient" required>
+                <option value="">Loading friends…</option>
+              </select>
+              <label for="secret-message">Your secret message</label>
+              <textarea
+                id="secret-message"
+                rows="4"
+                maxlength="500"
+                placeholder="A kind note, a fun memory, or a Christmas surprise…"
+                required
+              ></textarea>
+              <button class="button button-primary full" type="submit">
+                Send secretly <span>↗</span>
+              </button>
+            </form>
+            <p id="secret-status" class="message" aria-live="polite"></p>
+          </section>
+
+          <section class="panel inbox-panel">
+            <div class="panel-title">
+              <div>
+                <p class="eyebrow">A surprise for you</p>
+                <h2>Your secret inbox</h2>
+              </div>
+              <span class="panel-emoji">🎀</span>
+            </div>
+            <div id="inbox-list" class="stack-list">
+              <p class="empty-state">Your surprises will appear here.</p>
+            </div>
+          </section>
+
+          <section class="panel wish-panel">
+            <div class="panel-title">
+              <div>
+                <p class="eyebrow">Spread the cheer</p>
+                <h2>Friends’ wish wall</h2>
+              </div>
+              <span class="panel-emoji">⭐</span>
+            </div>
+            <form id="wish-form" class="wish-form">
+              <textarea
+                id="wish-message"
+                rows="2"
+                maxlength="240"
+                placeholder="Leave a Christmas wish for everyone…"
+                required
+              ></textarea
+              ><button class="button button-secondary" type="submit">
+                Post wish
+              </button>
+            </form>
+            <p id="wish-status" class="message" aria-live="polite"></p>
+            <div id="wish-list" class="stack-list">
+              <p class="empty-state">
+                The wish wall is waiting for its first message.
+              </p>
+            </div>
+          </section>
+
+          <section class="panel friends-panel">
+            <div class="panel-title">
+              <div>
+                <p class="eyebrow">Your little circle</p>
+                <h2>Friends here</h2>
+              </div>
+              <span class="panel-emoji">🧑‍🎄</span>
+            </div>
+            <div id="friends-list" class="friend-list">
+              <p class="empty-state">Loading your friends…</p>
+            </div>
+            <p class="fine-print">
+              Only signed-in members can see this Christmas space. Invite
+              friends by sharing your website link.
+            </p>
+          </section>
+        </div>
+        <footer class="footer">
+          Made with ✨ and a little Christmas magic · <span id="year"></span>
+        </footer>
+      </section>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

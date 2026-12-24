@@ -1,0 +1,432 @@
+{
+  "snapshots": [
+    {
+      "id": "snap_1798107168745_ax8q6f",
+      "timestamp": 1798107168745,
+      "description": "File saved",
+      "affectedFiles": [
+        "index.html"
+      ],
+      "workspaceState": {
+        "index.html": "bb7208bc9b5d"
+      }
+    },
+    {
+      "id": "snap_1798107169914_951wc3",
+      "timestamp": 1798107169914,
+      "description": "File saved",
+      "affectedFiles": [
+        "index.html"
+      ],
+      "workspaceState": {
+        "index.html": "946cae1f2460"
+      }
+    },
+    {
+      "id": "snap_1798107172037_mhxybg",
+      "timestamp": 1798107172037,
+      "description": "File saved",
+      "affectedFiles": [
+        "index.html"
+      ],
+      "workspaceState": {
+        "index.html": "ec83bd9a0670"
+      }
+    },
+    {
+      "id": "snap_1798107173541_m9z0nq",
+      "timestamp": 1798107173541,
+      "description": "File saved",
+      "affectedFiles": [
+        "index.html"
+      ],
+      "workspaceState": {
+        "index.html": "e35f8e19f947"
+      }
+    },
+    {
+      "id": "snap_1798107178067_01gdtv",
+      "timestamp": 1798107178067,
+      "description": "File saved",
+      "affectedFiles": [
+        "index.html"
+      ],
+      "workspaceState": {
+        "index.html": "ad5c0dc0cbc5"
+      }
+    },
+    {
+      "id": "snap_1798107180068_eyzkbz",
+      "timestamp": 1798107180068,
+      "description": "File saved",
+      "affectedFiles": [
+        "index.html"
+      ],
+      "workspaceState": {
+        "index.html": "b9c2e69805b2"
+      }
+    },
+    {
+      "id": "snap_1798107181277_xwf335",
+      "timestamp": 1798107181277,
+      "description": "File saved",
+      "affectedFiles": [
+        "index.html"
+      ],
+      "workspaceState": {
+        "index.html": "ad5c0dc0cbc5"
+      }
+    },
+    {
+      "id": "snap_1798107184398_4h5utz",
+      "timestamp": 1798107184398,
+      "description": "File saved",
+      "affectedFiles": [
+        "index.html"
+      ],
+      "workspaceState": {
+        "index.html": "de3f9197fd72"
+      }
+    },
+    {
+      "id": "snap_1798107278597_y7gg7u",
+      "timestamp": 1798107278597,
+      "description": "File saved",
+      "affectedFiles": [
+        "index.html"
+      ],
+      "workspaceState": {
+        "index.html": "9648f084ac79"
+      }
+    },
+    {
+      "id": "snap_1798108122501_5e0c9g",
+      "timestamp": 1798108122501,
+      "description": "Document changed",
+      "affectedFiles": [
+        "index.html"
+      ],
+      "workspaceState": {
+        "app.js": "0624f9453b89",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "9ccd1fa874d7",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798108129666_vxm96g",
+      "timestamp": 1798108129666,
+      "description": "File saved",
+      "affectedFiles": [
+        "index.html"
+      ],
+      "workspaceState": {
+        "app.js": "0624f9453b89",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798108968587_7lt28d",
+      "timestamp": 1798108968587,
+      "description": "File saved",
+      "affectedFiles": [
+        "app.js"
+      ],
+      "workspaceState": {
+        "app.js": "598228818b84",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798108989158_ew4nh3",
+      "timestamp": 1798108989158,
+      "description": "Files created",
+      "affectedFiles": [
+        ".env"
+      ],
+      "workspaceState": {
+        ".env": "e3b0c44298fc",
+        "app.js": "598228818b84",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798108993428_02h0jn",
+      "timestamp": 1798108993428,
+      "description": "File saved",
+      "affectedFiles": [
+        ".env"
+      ],
+      "workspaceState": {
+        ".env": "b16efac145e9",
+        "app.js": "598228818b84",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798108995342_1ywbe8",
+      "timestamp": 1798108995342,
+      "description": "File saved",
+      "affectedFiles": [
+        ".env"
+      ],
+      "workspaceState": {
+        ".env": "e3b0c44298fc",
+        "app.js": "598228818b84",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798109023760_c00yuz",
+      "timestamp": 1798109023760,
+      "description": "File saved",
+      "affectedFiles": [
+        "app.js"
+      ],
+      "workspaceState": {
+        ".env": "e3b0c44298fc",
+        "app.js": "af26a49170bf",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798109024862_uh9vow",
+      "timestamp": 1798109024862,
+      "description": "File saved",
+      "affectedFiles": [
+        "app.js"
+      ],
+      "workspaceState": {
+        ".env": "e3b0c44298fc",
+        "app.js": "4d898fe8a2b7",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798109025837_svao7z",
+      "timestamp": 1798109025837,
+      "description": "File saved",
+      "affectedFiles": [
+        "app.js"
+      ],
+      "workspaceState": {
+        ".env": "e3b0c44298fc",
+        "app.js": "881bbd94112d",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798109029573_tsq0mi",
+      "timestamp": 1798109029573,
+      "description": "File saved",
+      "affectedFiles": [
+        "app.js"
+      ],
+      "workspaceState": {
+        ".env": "e3b0c44298fc",
+        "app.js": "369734634316",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798109040162_am08qa",
+      "timestamp": 1798109040162,
+      "description": "File saved",
+      "affectedFiles": [
+        ".env"
+      ],
+      "workspaceState": {
+        ".env": "6bd872f0e78e",
+        "app.js": "369734634316",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798109054624_gkamf3",
+      "timestamp": 1798109054624,
+      "description": "File saved",
+      "affectedFiles": [
+        ".env"
+      ],
+      "workspaceState": {
+        ".env": "277cdbda79fa",
+        "app.js": "369734634316",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798109059654_hdkxcq",
+      "timestamp": 1798109059654,
+      "description": "File saved",
+      "affectedFiles": [
+        ".env"
+      ],
+      "workspaceState": {
+        ".env": "dbfc221b2441",
+        "app.js": "369734634316",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798109062097_0egd1t",
+      "timestamp": 1798109062097,
+      "description": "File saved",
+      "affectedFiles": [
+        ".env"
+      ],
+      "workspaceState": {
+        ".env": "54aaa9eedde8",
+        "app.js": "369734634316",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "b50e1a6d5641",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798109112469_wavca3",
+      "timestamp": 1798109112469,
+      "description": "File saved",
+      "affectedFiles": [
+        "README.md"
+      ],
+      "workspaceState": {
+        ".env": "54aaa9eedde8",
+        "app.js": "369734634316",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "README.md": "e3b0c44298fc",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798109117425_hw31yr",
+      "timestamp": 1798109117425,
+      "description": "Files deleted",
+      "affectedFiles": [
+        "README.md"
+      ],
+      "workspaceState": {
+        ".env": "54aaa9eedde8",
+        "app.js": "369734634316",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "styles.css": "cfd2042017c4"
+      }
+    },
+    {
+      "id": "snap_1798109122138_tew3w9",
+      "timestamp": 1798109122138,
+      "description": "File saved",
+      "affectedFiles": [
+        "styles.css"
+      ],
+      "workspaceState": {
+        ".env": "54aaa9eedde8",
+        "app.js": "369734634316",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "styles.css": "fe82064f232c"
+      }
+    },
+    {
+      "id": "snap_1798109156656_hubdoc",
+      "timestamp": 1798109156656,
+      "description": "File saved",
+      "affectedFiles": [
+        "app.js"
+      ],
+      "workspaceState": {
+        ".env": "54aaa9eedde8",
+        "app.js": "4780bd2b220f",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "styles.css": "fe82064f232c"
+      }
+    },
+    {
+      "id": "snap_1798109161643_sqhfyc",
+      "timestamp": 1798109161643,
+      "description": "File saved",
+      "affectedFiles": [
+        "app.js"
+      ],
+      "workspaceState": {
+        ".env": "54aaa9eedde8",
+        "app.js": "1f3dd2ca9911",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "styles.css": "fe82064f232c"
+      }
+    },
+    {
+      "id": "snap_1798109170611_abhi9v",
+      "timestamp": 1798109170611,
+      "description": "Files created",
+      "affectedFiles": [
+        ".gitignore"
+      ],
+      "workspaceState": {
+        ".env": "54aaa9eedde8",
+        ".gitignore": "e3b0c44298fc",
+        "app.js": "1f3dd2ca9911",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "styles.css": "fe82064f232c"
+      }
+    },
+    {
+      "id": "snap_1798109174993_dce5xb",
+      "timestamp": 1798109174993,
+      "description": "File saved",
+      "affectedFiles": [
+        ".gitignore"
+      ],
+      "workspaceState": {
+        ".env": "54aaa9eedde8",
+        ".gitignore": "e9cbb0224c4a",
+        "app.js": "1f3dd2ca9911",
+        "firestore.rules": "aeb8b2a37003",
+        "index.html": "52c00d03e5b8",
+        "styles.css": "fe82064f232c"
+      }
+    }
+  ]
+}

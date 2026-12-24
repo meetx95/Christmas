@@ -1,0 +1,41 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function validText(value, maxLength) {
+      return value is string && value.size() > 0 && value.size() <= maxLength;
+    }
+
+    match /users/{userId} {
+      // Signed-in members can see display names to choose a friend. No email is stored here.
+      allow read: if signedIn();
+      allow create: if signedIn() && request.auth.uid == userId
+        && validText(request.resource.data.displayName, 32);
+      allow update: if signedIn() && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['displayName', 'createdAt'])
+        && validText(request.resource.data.displayName, 32);
+      allow delete: if signedIn() && request.auth.uid == userId;
+    }
+
+    match /secrets/{secretId} {
+      allow create: if signedIn()
+        && request.resource.data.senderUid == request.auth.uid
+        && request.resource.data.recipientUid is string
+        && request.resource.data.recipientUid != request.auth.uid
+        && validText(request.resource.data.message, 500)
+        && validText(request.resource.data.senderName, 32);
+      allow read: if signedIn()
+        && (resource.data.senderUid == request.auth.uid || resource.data.recipientUid == request.auth.uid);
+      allow update, delete: if false;
+    }
+
+    match /wishes/{wishId} {
+      allow read: if signedIn();
+      allow create: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && validText(request.resource.data.message, 240)
+        && validText(request.resource.data.displayName, 32);
+      allow update, delete: if signedIn() && resource.data.uid == request.auth.uid;
+    }
+  }
+}

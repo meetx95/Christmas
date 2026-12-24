@@ -3,212 +3,152 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#102d25" />
-    <title>Christmas Together 🎄</title>
+    <meta name="theme-color" content="#071b17" />
+    <meta
+      name="description"
+      content="A little Christmas secret, made just for you."
+    />
+    <title>A Christmas Secret ✦</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="snow" aria-hidden="true">❄　 ·　 ❅　 ·　 ❄　 ·　 ❅　 ·　 ❄</div>
-    <main class="shell">
-      <header class="topbar">
-        <a class="brand" href="#"
-          ><span class="brand-icon">🎄</span
-          ><span>Christmas <b>Together</b></span></a
-        >
-        <div class="top-actions">
-          <span id="user-label" class="user-label"></span
-          ><button
-            id="logout-btn"
-            class="button button-ghost hidden"
-            type="button"
-          >
-            Log out
-          </button>
-        </div>
-      </header>
+    <div class="grain"></div>
+    <div class="snow" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Christmas Secret home"
+        ><span class="brand-star">✳</span> THE LITTLE NORTH POLE</a
+      >
+      <span class="top-note">A private little Christmas corner</span>
+    </header>
 
-      <section id="auth-view" class="auth-layout">
-        <div class="hero-copy">
-          <p class="eyebrow">A little place for your people</p>
-          <h1>Make this Christmas<br /><em>feel a little closer.</em></h1>
-          <p class="hero-description">
-            Send a secret note, leave a kind wish, and share a little festive
-            magic with your friends.
-          </p>
-          <div class="hero-tags">
-            <span>✦ Secret surprises</span><span>✦ Friends-only space</span>
-          </div>
+    <main>
+      <section class="gate screen" id="gate">
+        <div class="eyebrow">
+          <span></span> DECEMBER 24 · A SPECIAL DELIVERY <span></span>
         </div>
-        <div class="auth-card">
-          <div class="auth-heading">
-            <span class="mini-tree">✳</span>
-            <h2 id="auth-title">Welcome back</h2>
-            <p id="auth-subtitle">Sign in to visit your Christmas corner.</p>
-          </div>
-          <form id="auth-form">
-            <label id="name-label" class="hidden" for="display-name"
-              >Your name</label
-            >
+        <div class="ornament">✦</div>
+        <p class="script">psst... this one's for you</p>
+        <h1>Some things are<br /><em>better kept</em> secret.</h1>
+        <p class="intro">
+          A tiny Christmas surprise is waiting behind this door.<br />Only the
+          person with the little secret code can open it.
+        </p>
+        <div class="lock-card">
+          <label for="secretCode">YOUR SECRET CODE</label>
+          <div class="code-row">
             <input
-              id="display-name"
-              class="hidden"
-              type="text"
-              maxlength="32"
-              placeholder="e.g. Alex"
-              autocomplete="name"
-            />
-            <label for="email">Email address</label>
-            <input
-              id="email"
-              type="email"
-              placeholder="you@example.com"
-              autocomplete="email"
-              required
-            />
-            <label for="password">Password</label>
-            <input
-              id="password"
+              id="secretCode"
               type="password"
-              placeholder="At least 6 characters"
-              minlength="6"
-              autocomplete="current-password"
-              required
+              placeholder="Enter the magic word"
+              autocomplete="off"
             />
-            <button
-              id="auth-submit"
-              class="button button-primary full"
-              type="submit"
-            >
-              Sign in
+            <button id="unlockBtn" type="button" aria-label="Unlock surprise">
+              ↗
             </button>
-          </form>
-          <p class="switch-auth">
-            <span id="switch-copy">New here?</span>
-            <button id="switch-auth" class="text-button" type="button">
-              Create an account
-            </button>
+          </div>
+          <p class="hint" id="hint">
+            Hint: change this clue in <code>script.js</code>.
           </p>
-          <p id="auth-error" class="message error" role="alert"></p>
+        </div>
+        <div class="tiny-footer">
+          MADE WITH A LITTLE CHRISTMAS MAGIC <span>♥</span>
         </div>
       </section>
 
-      <section id="app-view" class="hidden">
-        <div class="welcome-panel">
-          <div>
-            <p class="eyebrow">Your private Christmas corner</p>
-            <h1>
-              Welcome, <span id="welcome-name">friend</span> <span>✨</span>
-            </h1>
-            <p>There’s a little magic waiting for you.</p>
-          </div>
-          <div class="countdown">
-            <span>🎁</span>
-            <div>
-              <small>Christmas is</small
-              ><strong id="countdown-text">Loading…</strong>
-            </div>
-          </div>
+      <section class="reveal screen hidden" id="reveal">
+        <div class="eyebrow">
+          <span></span> DELIVERY CONFIRMED <span></span>
         </div>
-
-        <div class="dashboard-grid">
-          <section class="panel compose-panel">
-            <div class="panel-title">
-              <div>
-                <p class="eyebrow">Send a little magic</p>
-                <h2>Secret surprise</h2>
-              </div>
-              <span class="panel-emoji">💌</span>
-            </div>
-            <form id="secret-form">
-              <label for="recipient">Choose a friend</label>
-              <select id="recipient" required>
-                <option value="">Loading friends…</option>
-              </select>
-              <label for="secret-message">Your secret message</label>
-              <textarea
-                id="secret-message"
-                rows="4"
-                maxlength="500"
-                placeholder="A kind note, a fun memory, or a Christmas surprise…"
-                required
-              ></textarea>
-              <button class="button button-primary full" type="submit">
-                Send secretly <span>↗</span>
-              </button>
-            </form>
-            <p id="secret-status" class="message" aria-live="polite"></p>
-          </section>
-
-          <section class="panel inbox-panel">
-            <div class="panel-title">
-              <div>
-                <p class="eyebrow">A surprise for you</p>
-                <h2>Your secret inbox</h2>
-              </div>
-              <span class="panel-emoji">🎀</span>
-            </div>
-            <div id="inbox-list" class="stack-list">
-              <p class="empty-state">Your surprises will appear here.</p>
-            </div>
-          </section>
-
-          <section class="panel wish-panel">
-            <div class="panel-title">
-              <div>
-                <p class="eyebrow">Spread the cheer</p>
-                <h2>Friends’ wish wall</h2>
-              </div>
-              <span class="panel-emoji">⭐</span>
-            </div>
-            <form id="wish-form" class="wish-form">
-              <textarea
-                id="wish-message"
-                rows="2"
-                maxlength="240"
-                placeholder="Leave a Christmas wish for everyone…"
-                required
-              ></textarea
-              ><button class="button button-secondary" type="submit">
-                Post wish
-              </button>
-            </form>
-            <p id="wish-status" class="message" aria-live="polite"></p>
-            <div id="wish-list" class="stack-list">
-              <p class="empty-state">
-                The wish wall is waiting for its first message.
-              </p>
-            </div>
-          </section>
-
-          <section class="panel friends-panel">
-            <div class="panel-title">
-              <div>
-                <p class="eyebrow">Your little circle</p>
-                <h2>Friends here</h2>
-              </div>
-              <span class="panel-emoji">🧑‍🎄</span>
-            </div>
-            <div id="friends-list" class="friend-list">
-              <p class="empty-state">Loading your friends…</p>
-            </div>
-            <p class="fine-print">
-              Only signed-in members can see this Christmas space. Invite
-              friends by sharing your website link.
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="script">
+              Merry Christmas,
+              <span id="recipientInline">wonderful human</span> ✨
             </p>
-          </section>
+            <h1>You've found<br />your little <em>surprise.</em></h1>
+            <p class="intro">
+              The world gets a little softer when we make room for small moments
+              of wonder.
+            </p>
+            <button class="gold-button" id="openLetter">
+              OPEN YOUR LETTER <span>↗</span>
+            </button>
+          </div>
+          <div
+            class="tree-scene"
+            aria-label="Decorated Christmas tree illustration"
+          >
+            <div class="moon"></div>
+            <div class="tree-star">✦</div>
+            <div class="tree">
+              <i class="branch b1"></i><i class="branch b2"></i
+              ><i class="branch b3"></i>
+              <i class="trunk"></i>
+              <b class="bauble ba1"></b><b class="bauble ba2"></b
+              ><b class="bauble ba3"></b> <b class="bauble ba4"></b
+              ><b class="bauble ba5"></b><b class="bauble ba6"></b>
+            </div>
+            <div class="tree-shadow"></div>
+            <span class="scene-caption">A little wonder, just for you</span>
+          </div>
         </div>
-        <footer class="footer">
-          Made with ✨ and a little Christmas magic · <span id="year"></span>
-        </footer>
+        <div class="memory-strip">
+          <div>
+            <span>01</span>
+            <p>ONE SMALL SURPRISE</p>
+          </div>
+          <div>
+            <span>02</span>
+            <p>A NOTE FROM THE HEART</p>
+          </div>
+          <div>
+            <span>03</span>
+            <p>A WISH FOR YOUR YEAR</p>
+          </div>
+        </div>
       </section>
     </main>
-    <div id="toast" class="toast" role="status" aria-live="polite"></div>
-    <script type="module" src="app.js"></script>
+
+    <div
+      class="modal hidden"
+      id="letterModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="letterTitle"
+    >
+      <div class="modal-backdrop" id="closeBackdrop"></div>
+      <article class="letter">
+        <button class="close" id="closeLetter" aria-label="Close letter">
+          ×
+        </button>
+        <div class="letter-stamp">✦ NORTH POLE POST ✦</div>
+        <p class="script">A little note for you</p>
+        <h2 id="letterTitle">
+          Dear <span id="recipientName">wonderful human</span>,
+        </h2>
+        <p id="letterMessage">
+          I hope this Christmas brings you peaceful moments, unexpected
+          laughter, and plenty of reasons to smile. Thank you for being a bright
+          part of this world. May the coming year be full of good stories, brave
+          beginnings, and lovely surprises.
+        </p>
+        <p class="signoff">
+          With warm wishes, <span id="senderName">Your Secret Santa</span> ♥
+        </p>
+        <div class="letter-bottom">SEALED WITH CHRISTMAS MAGIC · 25 DEC</div>
+      </article>
+    </div>
+
+    <footer class="site-footer">
+      © <span id="year"></span> THE LITTLE NORTH POLE <span>✦</span> KEEP THE
+      MAGIC KIND.
+    </footer>
+    <script src="script.js"></script>
   </body>
 </html>
